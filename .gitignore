@@ -1,0 +1,40 @@
+
+###> symfony/framework-bundle ###
+/public/bundles/
+/var/
+/vendor/
+
+# Local environment overrides (never commit)
+/.env.local
+/.env.local.php
+/.env.*.local
+
+# Private secrets
+/config/secrets/prod/prod.decrypt.private.php
+###< symfony/framework-bundle ###
+
+###> composer ###
+/composer.phar
+###< composer ###
+
+###> phpunit ###
+/.phpunit.result.cache
+/.phpunit.cache/
+/coverage/
+###< phpunit ###
+
+###> tools ###
+/.php-cs-fixer.cache
+/.php-cs-fixer.dist.php
+/.phpstan.cache/
+/phpstan.neon.local
+/.psalm/
+###< tools ###
+
+###> IDE / OS ###
+.DS_Store
+/.idea/
+/.vscode/
+*.swp
+*~
+###< IDE / OS ###
